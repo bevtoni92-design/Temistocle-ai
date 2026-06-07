@@ -1,0 +1,11 @@
+streamlit
+python-docx
+numpy
+ollama
+requests
+pypdf
+folium
+streamlit-folium
+osmnx
+geopandas
+shapely
